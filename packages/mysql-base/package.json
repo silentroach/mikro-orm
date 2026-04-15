@@ -58,7 +58,7 @@
     "@mikro-orm/knex": "^4.5.10"
   },
   "devDependencies": {
-    "@mikro-orm/core": "^4.5.10"
+    "@mikro-orm/core": "^7.0.10"
   },
   "peerDependencies": {
     "@mikro-orm/core": "^4.0.0||^5.0.0-dev.0",
